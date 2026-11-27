@@ -1,6 +1,6 @@
 +++
 draft = false
-modified = 'Sun Feb 05 2023 20:40:19 GMT-0600'
+modified = '2023-02-05T20:40:19-0600'
 published = '2022-11-14T00:00:00-06:00'
 summary = """
 A custom React component that allows the user to filter through a list of 
